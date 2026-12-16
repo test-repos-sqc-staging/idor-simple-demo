@@ -11,7 +11,7 @@ const accounts = {
 
 app.get('/login/:userId', (req, res) => {
   req.session.userId = req.params.userId;
-  res.send('logged in as ' + req.params.userId);
+  res.json({ message: 'logged in as', userId: req.params.userId });
 });
 
 app.get('/account/:id', (req, res) => {
